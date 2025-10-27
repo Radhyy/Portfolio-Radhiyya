@@ -120,7 +120,7 @@ const Hero: React.FC = () => {
               <div className="relative">
                 <span className="absolute -inset-1 blur-xl bg-gradient-to-r from-primary via-secondary to-purple-500 opacity-30"></span>
                 <span className="relative inline-block bg-gradient-to-r from-white via-primary to-secondary bg-clip-text text-transparent">
-                  Creative Full-Stack Developer
+                  Cloud Engginer
                 </span>
               </div>
             </motion.h1>
